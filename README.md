@@ -1,0 +1,50 @@
+# Shailly Sharma
+
+**Program Manager · Strategy & Operations**
+
+> I turn complex business objectives into structured execution, scalable processes and measurable outcomes.
+
+I work where a business knows it wants to grow but has no agreed plan for how. I turn that into priorities, owners, timelines and a review rhythm, then keep it moving.
+
+## Selected outcomes
+
+| Outcome | Context | My role | Read |
+|---|---|---|---|
+| ~$100K revenue contributed by new customer acquisition | ParcelPath (agency client) | Managed the engagement end to end | [Case study](https://github.com/shaillysharma073/strategy-execution-portfolio/blob/main/case-studies/parcelpath-customer-acquisition.md) |
+| 30+ events, selected activations up to 6× revenue against investment | Ruba | Managed the event program | [Case study](https://github.com/shaillysharma073/program-management-portfolio/blob/main/case-studies/ruba-event-program.md) |
+| 250%+ growth in WooCommerce sessions | Carbon-fiber products e-commerce brand (agency client) | Led growth work, supported website changes | [Case study](https://github.com/shaillysharma073/strategy-execution-portfolio/blob/main/case-studies/ecommerce-traffic-growth.md) |
+| Data-to-API product taken from scratch through execution | One8Data | Product Manager | [Case study](https://github.com/shaillysharma073/program-management-portfolio/blob/main/case-studies/one8data-data-to-api.md) |
+
+## How I approach complex work
+
+```mermaid
+flowchart LR
+  A[Diagnose the real problem] --> B[Map stakeholders and constraints]
+  B --> C[Compare options]
+  C --> D[Get a decision from the right owner]
+  D --> E[Plan owners and dates]
+  E --> F[Review weekly]
+  F --> G[Measure and adjust]
+  G --> F
+```
+
+## Portfolio
+
+| Repository | What it shows |
+|---|---|
+| [Program Management & Delivery](https://github.com/shaillysharma073/program-management-portfolio) | Governance, RACI, RAID, dependencies, delivery |
+| [Strategy & Business Execution](https://github.com/shaillysharma073/strategy-execution-portfolio) | Diagnosis, prioritisation, growth decisions |
+| [Business Operations & Process Improvement](https://github.com/shaillysharma073/business-operations-portfolio) | Intake, escalation, quality, continuity |
+| [AI & Automation for Operations](https://github.com/shaillysharma073/ai-automation-operations) | Where to automate, and where a person must approve |
+| [Performance & Executive Reporting](https://github.com/shaillysharma073/executive-reporting-portfolio) | KPI choice, health reporting, review cadence |
+
+Every document is labelled as **actual experience**, **proposed framework** or **illustrative example**, so you know which is which.
+
+## Areas of expertise
+
+Program and project management · Stakeholder alignment · Prioritisation · Process improvement · KPI reporting · AI and workflow automation · Agile and Jira
+
+**Tools:** Jira · Power BI · Looker Studio · Google Analytics · Klaviyo
+**Certifications:** Project Management Fundamentals (IBM) · Atlassian Credentialed in JSM Fundamentals with AI · Fundamentals of Predictive Project Management
+
+**Connect:** [LinkedIn](https://www.linkedin.com/in/shaillysharma073)

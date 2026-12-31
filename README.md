@@ -15,7 +15,7 @@ I work where a business knows it wants to grow but has no agreed plan for how. I
 
 ### [Portfolio website](https://shaillysharma073.github.io)
 
-**25 brands handled**, including **ParcelPath** and **[Ruba](https://rubarelief.com)**.
+**25 brands handled**, including **[ParcelPath](https://parcelpath.com)**, **[Ruba](https://rubarelief.com)**, **[One8Data](https://www.one8data.com)** and **[UnikBrushes](https://www.unikbrushes.com)**.
 
 ## Selected outcomes
 

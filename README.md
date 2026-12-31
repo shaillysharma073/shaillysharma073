@@ -1,7 +1,5 @@
 ![Shailly Sharma](assets/banner.svg)
 
-<img src="assets/shailly-sharma.jpg" alt="Shailly Sharma" width="180" align="right">
-
 # Shailly Sharma
 
 **Program Manager · Strategy & Operations**

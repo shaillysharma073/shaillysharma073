@@ -1,3 +1,5 @@
+![Shailly Sharma](assets/banner.svg)
+
 # Shailly Sharma
 
 **Program Manager · Strategy & Operations**
@@ -5,6 +7,11 @@
 > I turn complex business objectives into structured execution, scalable processes and measurable outcomes.
 
 I work where a business knows it wants to grow but has no agreed plan for how. I turn that into priorities, owners, timelines and a review rhythm, then keep it moving.
+
+![Experience](https://img.shields.io/badge/Experience-5%2B%20years-14586b?style=for-the-badge)
+![Brands](https://img.shields.io/badge/Client%20brands-20%2B-0b1f3a?style=for-the-badge)
+![Events](https://img.shields.io/badge/Events-30%2B-14586b?style=for-the-badge)
+![Revenue](https://img.shields.io/badge/ParcelPath-~%24100K%20contributed-0b1f3a?style=for-the-badge)
 
 ## Selected outcomes
 
@@ -39,6 +46,39 @@ flowchart LR
 | [Performance & Executive Reporting](https://github.com/shaillysharma073/executive-reporting-portfolio) | KPI choice, health reporting, review cadence |
 
 Every document is labelled as **actual experience**, **proposed framework** or **illustrative example**, so you know which is which.
+
+## Capability map
+
+```mermaid
+mindmap
+  root((Shailly))
+    Programs
+      Planning
+      Stakeholders
+      Risks and dependencies
+    Strategy
+      Diagnosis
+      Prioritisation
+      Growth
+    Operations
+      Process improvement
+      SOPs and escalation
+    Insight
+      KPI dashboards
+      Weekly reviews
+    Technology
+      AI and automation
+      Agile and Jira
+```
+
+## Career path
+
+```mermaid
+timeline
+  2021 : Head of Marketing and Operations, National Journal for Legal Research and Innovative Ideas
+  2025 : Program Manager, UnikBrushes
+  2026 : Product Manager, One8Data
+```
 
 ## Areas of expertise
 

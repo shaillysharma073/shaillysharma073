@@ -8,10 +8,12 @@
 
 I work where a business knows it wants to grow but has no agreed plan for how. I turn that into priorities, owners, timelines and a review rhythm, then keep it moving.
 
-![Experience](https://img.shields.io/badge/Experience-5%2B%20years-14586b?style=for-the-badge)
-![Brands](https://img.shields.io/badge/Client%20brands-20%2B-0b1f3a?style=for-the-badge)
-![Events](https://img.shields.io/badge/Events-30%2B-14586b?style=for-the-badge)
-![Revenue](https://img.shields.io/badge/ParcelPath-~%24100K%20contributed-0b1f3a?style=for-the-badge)
+![Experience](https://img.shields.io/badge/Experience-5%2B%20years-14586b?style=flat-square)
+![Brands](https://img.shields.io/badge/Client%20brands-20%2B-0b1f3a?style=flat-square)
+![Events](https://img.shields.io/badge/Events-30%2B-14586b?style=flat-square)
+![Revenue](https://img.shields.io/badge/ParcelPath-~%24100K%20contributed-0b1f3a?style=flat-square)
+
+### [Portfolio website](https://shaillysharma073.github.io)
 
 ## Selected outcomes
 

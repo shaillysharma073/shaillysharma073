@@ -82,6 +82,30 @@ timeline
   2026 : Product Manager, One8Data
 ```
 
+## Technical fluency
+
+Program manager first, comfortable with technology.
+
+| Area | Context |
+|---|---|
+| Databricks and Unity Catalog | Platform and access governance behind the One8Data product |
+| SQL analytics, dynamic SQL, multi-table joins | Product capabilities I defined and managed |
+| REST APIs | The product output: generated endpoints |
+| Authentication and API keys | Controlled access for API consumers |
+| Testing | 27 of 27 live tests successful, about 1-second response times |
+
+## Toolkit
+
+| Purpose | Tools |
+|---|---|
+| Delivery | Jira, Agile ways of working, Jira Service Management fundamentals |
+| Reporting and analytics | Power BI, Looker Studio, Google Analytics, Klaviyo |
+| Productivity | Microsoft Suite, Google Workspace |
+| Data and product | Databricks, Unity Catalog, SQL analytics, REST APIs (as Product Manager) |
+| E-commerce | WooCommerce (growth work, agency engagement) |
+
+[AI use cases and guardrails](https://github.com/shaillysharma073/ai-automation-operations)
+
 ## Areas of expertise
 
 Program and project management · Stakeholder alignment · Prioritisation · Process improvement · KPI reporting · AI and workflow automation · Agile and Jira

@@ -85,6 +85,7 @@ timeline
 Program and project management · Stakeholder alignment · Prioritisation · Process improvement · KPI reporting · AI and workflow automation · Agile and Jira
 
 **Tools:** Jira · Power BI · Looker Studio · Google Analytics · Klaviyo
+
 **Certifications:** Project Management Fundamentals (IBM) · Atlassian Credentialed in JSM Fundamentals with AI · Fundamentals of Predictive Project Management
 
 **Connect:** [LinkedIn](https://www.linkedin.com/in/shaillysharma073)
